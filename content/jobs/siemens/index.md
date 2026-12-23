@@ -7,4 +7,5 @@ url: 'https://www.siemens.com/en-us/company/electronic-design-automation/trendin
 date: '2026-02-24'
 ---
 
-- Designing and developing the **Generative and Agentic AI** solutions for next-generation Electronic Design Automation (EDA).
+- Designing and developing **Generative AI and Agentic AI so**lutions for **[FUSE](https://www.siemens.com/en-us/products/fuse-eda-ai-system/)**, next-generation Electronic Design Automation (EDA) platform.
+  - Core Expertise: MCP Infrastructure, Sub-Agents, Agent Skills, Registry
